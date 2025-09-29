@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		2B1354532E8A18E0009ED299 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B1354352E8A18DF009ED299 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B13543C2E8A18DF009ED299;
+			remoteInfo = LyftGuidence;
+		};
+		2B13545D2E8A18E0009ED299 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B1354352E8A18DF009ED299 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2B13543C2E8A18DF009ED299;
+			remoteInfo = LyftGuidence;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2B13543D2E8A18DF009ED299 /* LyftGuidence.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LyftGuidence.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B1354522E8A18E0009ED299 /* LyftGuidenceTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LyftGuidenceTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B13545C2E8A18E0009ED299 /* LyftGuidenceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LyftGuidenceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2B13543F2E8A18DF009ED299 /* LyftGuidence */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LyftGuidence;
+			sourceTree = "<group>";
+		};
+		2B1354552E8A18E0009ED299 /* LyftGuidenceTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LyftGuidenceTests;
+			sourceTree = "<group>";
+		};
+		2B13545F2E8A18E0009ED299 /* LyftGuidenceUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LyftGuidenceUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2B13543A2E8A18DF009ED299 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B13544F2E8A18E0009ED299 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B1354592E8A18E0009ED299 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B1354342E8A18DF009ED299 = {
+			isa = PBXGroup;
+			children = (
+				2B13543F2E8A18DF009ED299 /* LyftGuidence */,
+				2B1354552E8A18E0009ED299 /* LyftGuidenceTests */,
+				2B13545F2E8A18E0009ED299 /* LyftGuidenceUITests */,
+				2B13543E2E8A18DF009ED299 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2B13543E2E8A18DF009ED299 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2B13543D2E8A18DF009ED299 /* LyftGuidence.app */,
+				2B1354522E8A18E0009ED299 /* LyftGuidenceTests.xctest */,
+				2B13545C2E8A18E0009ED299 /* LyftGuidenceUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2B13543C2E8A18DF009ED299 /* LyftGuidence */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B1354662E8A18E0009ED299 /* Build configuration list for PBXNativeTarget "LyftGuidence" */;
+			buildPhases = (
+				2B1354392E8A18DF009ED299 /* Sources */,
+				2B13543A2E8A18DF009ED299 /* Frameworks */,
+				2B13543B2E8A18DF009ED299 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2B13543F2E8A18DF009ED299 /* LyftGuidence */,
+			);
+			name = LyftGuidence;
+			packageProductDependencies = (
+			);
+			productName = LyftGuidence;
+			productReference = 2B13543D2E8A18DF009ED299 /* LyftGuidence.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2B1354512E8A18E0009ED299 /* LyftGuidenceTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B1354692E8A18E0009ED299 /* Build configuration list for PBXNativeTarget "LyftGuidenceTests" */;
+			buildPhases = (
+				2B13544E2E8A18E0009ED299 /* Sources */,
+				2B13544F2E8A18E0009ED299 /* Frameworks */,
+				2B1354502E8A18E0009ED299 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B1354542E8A18E0009ED299 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2B1354552E8A18E0009ED299 /* LyftGuidenceTests */,
+			);
+			name = LyftGuidenceTests;
+			packageProductDependencies = (
+			);
+			productName = LyftGuidenceTests;
+			productReference = 2B1354522E8A18E0009ED299 /* LyftGuidenceTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2B13545B2E8A18E0009ED299 /* LyftGuidenceUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2B13546C2E8A18E0009ED299 /* Build configuration list for PBXNativeTarget "LyftGuidenceUITests" */;
+			buildPhases = (
+				2B1354582E8A18E0009ED299 /* Sources */,
+				2B1354592E8A18E0009ED299 /* Frameworks */,
+				2B13545A2E8A18E0009ED299 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2B13545E2E8A18E0009ED299 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2B13545F2E8A18E0009ED299 /* LyftGuidenceUITests */,
+			);
+			name = LyftGuidenceUITests;
+			packageProductDependencies = (
+			);
+			productName = LyftGuidenceUITests;
+			productReference = 2B13545C2E8A18E0009ED299 /* LyftGuidenceUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B1354352E8A18DF009ED299 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					2B13543C2E8A18DF009ED299 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					2B1354512E8A18E0009ED299 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 2B13543C2E8A18DF009ED299;
+					};
+					2B13545B2E8A18E0009ED299 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 2B13543C2E8A18DF009ED299;
+					};
+				};
+			};
+			buildConfigurationList = 2B1354382E8A18DF009ED299 /* Build configuration list for PBXProject "LyftGuidence" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B1354342E8A18DF009ED299;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2B13543E2E8A18DF009ED299 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2B13543C2E8A18DF009ED299 /* LyftGuidence */,
+				2B1354512E8A18E0009ED299 /* LyftGuidenceTests */,
+				2B13545B2E8A18E0009ED299 /* LyftGuidenceUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2B13543B2E8A18DF009ED299 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B1354502E8A18E0009ED299 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B13545A2E8A18E0009ED299 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B1354392E8A18DF009ED299 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B13544E2E8A18E0009ED299 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2B1354582E8A18E0009ED299 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2B1354542E8A18E0009ED299 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B13543C2E8A18DF009ED299 /* LyftGuidence */;
+			targetProxy = 2B1354532E8A18E0009ED299 /* PBXContainerItemProxy */;
+		};
+		2B13545E2E8A18E0009ED299 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2B13543C2E8A18DF009ED299 /* LyftGuidence */;
+			targetProxy = 2B13545D2E8A18E0009ED299 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2B1354642E8A18E0009ED299 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2B1354652E8A18E0009ED299 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2B1354672E8A18E0009ED299 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LyftGuidence/Preview Content\"";
+				DEVELOPMENT_TEAM = J58ZDFPQ77;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jael.LyftGuidence;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2B1354682E8A18E0009ED299 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"LyftGuidence/Preview Content\"";
+				DEVELOPMENT_TEAM = J58ZDFPQ77;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jael.LyftGuidence;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2B13546A2E8A18E0009ED299 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J58ZDFPQ77;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jael.LyftGuidenceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LyftGuidence.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LyftGuidence";
+			};
+			name = Debug;
+		};
+		2B13546B2E8A18E0009ED299 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J58ZDFPQ77;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jael.LyftGuidenceTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LyftGuidence.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LyftGuidence";
+			};
+			name = Release;
+		};
+		2B13546D2E8A18E0009ED299 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J58ZDFPQ77;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jael.LyftGuidenceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LyftGuidence;
+			};
+			name = Debug;
+		};
+		2B13546E2E8A18E0009ED299 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J58ZDFPQ77;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jael.LyftGuidenceUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LyftGuidence;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2B1354382E8A18DF009ED299 /* Build configuration list for PBXProject "LyftGuidence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B1354642E8A18E0009ED299 /* Debug */,
+				2B1354652E8A18E0009ED299 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B1354662E8A18E0009ED299 /* Build configuration list for PBXNativeTarget "LyftGuidence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B1354672E8A18E0009ED299 /* Debug */,
+				2B1354682E8A18E0009ED299 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B1354692E8A18E0009ED299 /* Build configuration list for PBXNativeTarget "LyftGuidenceTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B13546A2E8A18E0009ED299 /* Debug */,
+				2B13546B2E8A18E0009ED299 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2B13546C2E8A18E0009ED299 /* Build configuration list for PBXNativeTarget "LyftGuidenceUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2B13546D2E8A18E0009ED299 /* Debug */,
+				2B13546E2E8A18E0009ED299 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2B1354352E8A18DF009ED299 /* Project object */;
+}
