@@ -1,0 +1,6 @@
+{
+  "tripId": "trip101",
+  "passenger": { "id": "user99", "name": "Sofia" },
+  "status": "accepted",
+  "seats_available": 1
+}

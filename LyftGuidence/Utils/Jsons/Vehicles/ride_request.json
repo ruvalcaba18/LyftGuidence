@@ -1,0 +1,9 @@
+{
+  "rideId": "ride789",
+  "status": "pending",
+  "pickup": { "lat": 37.7749, "lng": -122.4194 },
+  "dropoff": { "lat": 37.7840, "lng": -122.4090 },
+  "vehicleType": "car",
+  "driver": null,
+  "eta_minutes": 20
+}

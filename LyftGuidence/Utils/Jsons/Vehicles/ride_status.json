@@ -1,0 +1,16 @@
+
+{
+  "rideId": "ride789",
+  "status": "assigned",
+  "pickup": { "lat": 37.7749, "lng": -122.4194 },
+  "dropoff": { "lat": 37.7840, "lng": -122.4090 },
+  "vehicleType": "car",
+  "driver": {
+    "id": "driver101",
+    "name": "Jorge",
+    "vehicle": "Toyota Prius",
+    "lat": 37.7760,
+    "lng": -122.4180
+  },
+  "eta_minutes": 5
+}

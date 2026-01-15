@@ -29,9 +29,43 @@
 		2B13545C2E8A18E0009ED299 /* LyftGuidenceUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LyftGuidenceUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		2B1354752E8A2FE8009ED299 /* Exceptions for "LyftGuidence" folder in "Compile Sources" phase from "LyftGuidence" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 2B1354392E8A18DF009ED299 /* Sources */;
+			membershipExceptions = (
+				Utils/Jsons/Vehicles/ride_cancel.json,
+				Utils/Jsons/Vehicles/ride_request.json,
+				Utils/Jsons/Vehicles/Vehicles.md,
+			);
+		};
+		2B1354D42E8ADD17009ED299 /* Exceptions for "LyftGuidence" folder in "Copy Bundle Resources" phase from "LyftGuidence" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 2B13543B2E8A18DF009ED299 /* Resources */;
+			membershipExceptions = (
+				Utils/Jsons/HotelShuttle/HotelShuttle.md,
+				Utils/Jsons/Micromobility/Micromobility.md,
+				Utils/Jsons/Orders/Orders.md,
+				Utils/Jsons/Trips/Trips.md,
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		2B13543F2E8A18DF009ED299 /* LyftGuidence */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2B1354752E8A2FE8009ED299 /* Exceptions for "LyftGuidence" folder in "Compile Sources" phase from "LyftGuidence" target */,
+				2B1354D42E8ADD17009ED299 /* Exceptions for "LyftGuidence" folder in "Copy Bundle Resources" phase from "LyftGuidence" target */,
+			);
+			explicitFileTypes = {
+				Utils/Jsons/HotelShuttle/HotelShuttle.md = text.apinotes;
+				Utils/Jsons/Micromobility/Micromobility.md = text.apinotes;
+				Utils/Jsons/Orders/Orders.md = text.apinotes;
+				Utils/Jsons/Trips/Trips.md = text.apinotes;
+				Utils/Jsons/Vehicles/Vehicles.md = text.apinotes;
+				"Utils/Jsons/Vehicles/ride_route.json " = text.json;
+			};
 			path = LyftGuidence;
 			sourceTree = "<group>";
 		};

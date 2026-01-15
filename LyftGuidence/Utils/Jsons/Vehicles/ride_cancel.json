@@ -1,0 +1,5 @@
+{
+  "rideId": "ride789",
+  "status": "cancelled",
+  "cancelReason": "user_request"
+}

@@ -1,0 +1,15 @@
+
+{
+  "orderId": "order001",
+  "status": "on_the_way",
+  "pickUp": { "lat": 37.7749, "lng": -122.4194 },
+  "dropOff": { "lat": 37.7840, "lng": -122.4090 },
+  "courier": {
+    "id": "cour123",
+    "name": "Carlos",
+    "vehicle": "bike",
+    "lat": 37.7760,
+    "lng": -122.4180
+  },
+  "eta_minutes": 12
+}

@@ -1,0 +1,9 @@
+{
+  "shuttleId": "shut456",
+  "passengers": [
+    { "id": "guest77", "name": "Alice", "room": 201 },
+    { "id": "guest88", "name": "Bob", "room": 305 }
+  ],
+  "seats_total": 12,
+  "seats_taken": 2
+}

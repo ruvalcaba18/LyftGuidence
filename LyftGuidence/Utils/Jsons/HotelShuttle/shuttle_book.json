@@ -1,0 +1,18 @@
+
+{
+  "reservationId": "res789",
+  "shuttleId": "shut456",
+  "status": "confirmed",
+  "pickup": {
+    "hotel": "Hotel California",
+    "lat": 37.7755,
+    "lng": -122.4185,
+    "time": "2025-09-25T08:30:00Z"
+  },
+  "dropoff": {
+    "airport": "SFO",
+    "lat": 37.6152,
+    "lng": -122.3899
+  },
+  "seats_reserved": 2
+}

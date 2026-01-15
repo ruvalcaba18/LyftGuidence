@@ -1,0 +1,15 @@
+{
+  "tripId": "trip101",
+  "driver": {
+    "id": "user45",
+    "name": "Ana",
+    "vehicle": "Toyota Prius"
+  },
+  "origin": { "lat": 37.7749, "lng": -122.4194 },
+  "destination": { "lat": 37.8040, "lng": -122.2711 },
+  "status": "waiting_for_passengers",
+  "seats_total": 3,
+  "seats_available": 3,
+  "eta_departure": "2025-09-24T14:00:00Z",
+  "cost_per_passenger": 8.50
+}

@@ -1,0 +1,8 @@
+{
+  "orderId": "order001",
+  "status": "created",
+  "pickUp": { "lat": 37.7749, "lng": -122.4194 },
+  "dropOff": { "lat": 37.7840, "lng": -122.4090 },
+  "packageType": "small_box",
+  "paymentStatus": "pending"
+}

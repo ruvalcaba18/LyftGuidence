@@ -1,0 +1,21 @@
+
+{
+  "shuttleId": "shut456",
+  "status": "en_route",
+  "currentLocation": {
+    "lat": 37.7800,
+    "lng": -122.4200
+  },
+  "eta_minutes": 15,
+  "pickupLocation": {
+    "hotelId": "hotel123",
+    "name": "Hotel California",
+    "lat": 37.7755,
+    "lng": -122.4185
+  },
+  "route": [
+    { "lat": 37.7755, "lng": -122.4185 },
+    { "lat": 37.7800, "lng": -122.4200 },
+    { "lat": 37.6152, "lng": -122.3899 }
+  ]
+}

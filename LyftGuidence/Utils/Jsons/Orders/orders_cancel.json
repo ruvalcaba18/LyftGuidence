@@ -1,0 +1,6 @@
+{
+  "orderId": "order001",
+  "status": "cancelled",
+  "cancelReason": "user_request",
+  "refundProcessed": true
+}

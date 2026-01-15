@@ -1,0 +1,24 @@
+[
+  {
+    "tripId": "trip101",
+    "driver": { "id": "user45", "name": "Ana", "vehicle": "Toyota Prius" },
+    "origin": { "lat": 37.7749, "lng": -122.4194 },
+    "destination": { "lat": 37.8040, "lng": -122.2711 },
+    "status": "waiting_for_passengers",
+    "seats_total": 3,
+    "seats_available": 2,
+    "eta_departure": "2025-09-24T14:00:00Z",
+    "cost_per_passenger": 8.50
+  },
+  {
+    "tripId": "trip102",
+    "driver": { "id": "user46", "name": "Luis", "vehicle": "Honda Civic" },
+    "origin": { "lat": 37.7800, "lng": -122.4200 },
+    "destination": { "lat": 37.8050, "lng": -122.2700 },
+    "status": "waiting_for_passengers",
+    "seats_total": 4,
+    "seats_available": 4,
+    "eta_departure": "2025-09-24T15:30:00Z",
+    "cost_per_passenger": 7.00
+  }
+]

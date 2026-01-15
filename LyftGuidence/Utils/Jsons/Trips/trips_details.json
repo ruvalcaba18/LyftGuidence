@@ -1,0 +1,20 @@
+
+
+  "tripId": "trip101",
+  "driver": { "id": "user45", "name": "Ana", "vehicle": "Toyota Prius" },
+  "origin": { "lat": 37.7749, "lng": -122.4194 },
+  "destination": { "lat": 37.8040, "lng": -122.2711 },
+  "status": "en_route",
+  "seats_total": 3,
+  "seats_available": 1,
+  "passengers": [
+    { "id": "user88", "name": "Luis" },
+    { "id": "user99", "name": "Sofia" }
+  ],
+  "route": [
+    { "lat": 37.7749, "lng": -122.4194 },
+    { "lat": 37.7900, "lng": -122.4000 },
+    { "lat": 37.8040, "lng": -122.2711 }
+  ],
+  "cost_per_passenger": 8.50
+}

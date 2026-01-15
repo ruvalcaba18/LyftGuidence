@@ -1,0 +1,19 @@
+
+[
+  {
+    "id": "cour123",
+    "name": "Carlos",
+    "vehicle": "bike",
+    "lat": 37.7760,
+    "lng": -122.4180,
+    "available": true
+  },
+  {
+    "id": "cour456",
+    "name": "Maria",
+    "vehicle": "car",
+    "lat": 37.7750,
+    "lng": -122.4170,
+    "available": true
+  }
+]
